@@ -54,17 +54,10 @@ readdir(folderPath, (err, files) => {
 function parseFirmwareList(firmwareNameList) {
     return firmwareNameList.flatMap((name) => {
         // Regex used to parse the filename
-        const match = name.match(/^([a-zA-Z0-9]+)_([a-zA-Z0-9]+)?(?:_([a-zA-Z0-9]+))?_([a-zA-Z0-9]+)_([0-9.]+)_([0-9]+)(?:_([0-9.]+))?\.(bin|gbl|hex)$/);
+        const match = name.match(/^([a-zA-Z0-9]+)_([a-zA-Z0-9-]+)?(?:_([a-zA-Z0-9]+))?_([a-zA-Z0-9]+)_([0-9.-]+)_([0-9]+)(?:_([0-9.]+))?\.(bin|gbl|hex)$/);
 
         if (match) {
             const [, dongleType, chipModel, firmwareType, firmwareDesc, version, baudRate, sdkVersion] = match;
-
-            // TODO: Handle Dongle-M firmware which does not have SDK version
-            let newSdkVersion = sdkVersion || '';
-
-            if(dongleType === 'donglem') {
-                newSdkVersion = '';
-            }
 
             return {
                 name,
@@ -74,7 +67,7 @@ function parseFirmwareList(firmwareNameList) {
                 firmwareDesc,
                 version,
                 baudRate,
-                sdkVersion: newSdkVersion,
+                sdkVersion: sdkVersion || '',
             };
         } else {
             console.log('Firmware info did not match pattern:', name);
@@ -98,8 +91,7 @@ function mapFirmwareType(type, chipModel) {
 
     const mappingRes = mapping[type];
     if (mappingRes) return mappingRes;
-    if (chipModel === 'esp32') return 'Official';
-
+    if ([ 'esp32',  'esp32-s3'].includes(chipModel)) return 'Official';
     return 'unknown';
 }
 
@@ -114,6 +106,8 @@ function mapDongleType(type) {
         donglepmg24: 'Dongle-PMG24',
         donglemzg23: 'Dongle-MZG23',
         donglepzg23: 'Dongle-PZG23',
+        donglepp10: 'Dongle-PP10',
+        donglemp10: 'Dongle-MP10',
     };
 
     return mapping[type] || 'unknown';
