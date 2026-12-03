@@ -198,7 +198,7 @@
       "firmwareDesc": "stable",
       "version": "1.0.3",
       "baudRate": "115200",
-      "sdkVersion": ""
+      "sdkVersion": "4.6.0"
     },
     {
       "name": "donglem_mg24_openthread_stable_1.0.0_115200_2.4.4.gbl",
@@ -208,7 +208,7 @@
       "firmwareDesc": "stable",
       "version": "1.0.0",
       "baudRate": "115200",
-      "sdkVersion": ""
+      "sdkVersion": "2.4.4"
     },
     {
       "name": "donglem_mg24_zigbee_stable_1.0.0_115200_7.4.5.gbl",
@@ -216,6 +216,66 @@
       "chipModel": "mg24",
       "firmwareType": "Zigbee",
       "firmwareDesc": "stable",
+      "version": "1.0.0",
+      "baudRate": "115200",
+      "sdkVersion": "7.4.5"
+    },
+    {
+      "name": "donglemp10_cc2674p10_openthread_stable_1.4-2.1_460800.hex",
+      "dongleType": "Dongle-MP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "OpenThread",
+      "firmwareDesc": "stable",
+      "version": "1.4-2.1",
+      "baudRate": "460800",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglemp10_cc2674p10_zigbee_stable_20250321_115200.hex",
+      "dongleType": "Dongle-MP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "Zigbee",
+      "firmwareDesc": "stable",
+      "version": "20250321",
+      "baudRate": "115200",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglemp10_cc2674p10_zigbee_stable_20250321_460800.hex",
+      "dongleType": "Dongle-MP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "Zigbee",
+      "firmwareDesc": "stable",
+      "version": "20250321",
+      "baudRate": "460800",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglemp10_cc2674p10_zigbee_stable_20250321_921600.hex",
+      "dongleType": "Dongle-MP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "Zigbee",
+      "firmwareDesc": "stable",
+      "version": "20250321",
+      "baudRate": "921600",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglemp10_cc2674p10_zigbeerouter_stable_20260511_115200.hex",
+      "dongleType": "Dongle-MP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "Zigbee Router",
+      "firmwareDesc": "stable",
+      "version": "20260511",
+      "baudRate": "115200",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglemp10_esp32-s3_factory_1.0.0_115200.bin",
+      "dongleType": "Dongle-MP10",
+      "chipModel": "esp32-s3",
+      "firmwareType": "Official",
+      "firmwareDesc": "factory",
       "version": "1.0.0",
       "baudRate": "115200",
       "sdkVersion": ""
@@ -357,6 +417,56 @@
       "firmwareType": "Zigbee Router",
       "firmwareDesc": "stable",
       "version": "7.5.0",
+      "baudRate": "115200",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglepp10_cc2674p10_openthread_stable_1.4-2.1_460800.hex",
+      "dongleType": "Dongle-PP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "OpenThread",
+      "firmwareDesc": "stable",
+      "version": "1.4-2.1",
+      "baudRate": "460800",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglepp10_cc2674p10_zigbee_stable_20250321_115200.hex",
+      "dongleType": "Dongle-PP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "Zigbee",
+      "firmwareDesc": "stable",
+      "version": "20250321",
+      "baudRate": "115200",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglepp10_cc2674p10_zigbee_stable_20250321_460800.hex",
+      "dongleType": "Dongle-PP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "Zigbee",
+      "firmwareDesc": "stable",
+      "version": "20250321",
+      "baudRate": "460800",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglepp10_cc2674p10_zigbee_stable_20250321_921600.hex",
+      "dongleType": "Dongle-PP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "Zigbee",
+      "firmwareDesc": "stable",
+      "version": "20250321",
+      "baudRate": "921600",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglepp10_cc2674p10_zigbeerouter_stable_20260511_115200.hex",
+      "dongleType": "Dongle-PP10",
+      "chipModel": "cc2674p10",
+      "firmwareType": "Zigbee Router",
+      "firmwareDesc": "stable",
+      "version": "20260511",
       "baudRate": "115200",
       "sdkVersion": ""
     },
