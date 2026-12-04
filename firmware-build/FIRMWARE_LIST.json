@@ -321,6 +321,26 @@
       "sdkVersion": "7.23.1"
     },
     {
+      "name": "donglep_cc2652p_openthread_stable_1.4-2.1_460800.hex",
+      "dongleType": "ZBDongle-P",
+      "chipModel": "cc2652p",
+      "firmwareType": "OpenThread",
+      "firmwareDesc": "stable",
+      "version": "1.4-2.1",
+      "baudRate": "460800",
+      "sdkVersion": ""
+    },
+    {
+      "name": "donglep_cc2652p_openthread_stable_1.4-2.1_921600.hex",
+      "dongleType": "ZBDongle-P",
+      "chipModel": "cc2652p",
+      "firmwareType": "OpenThread",
+      "firmwareDesc": "stable",
+      "version": "1.4-2.1",
+      "baudRate": "921600",
+      "sdkVersion": ""
+    },
+    {
       "name": "donglep_cc2652p_zigbee_stable_20240710_115200.hex",
       "dongleType": "ZBDongle-P",
       "chipModel": "cc2652p",
