@@ -281,6 +281,16 @@
       "sdkVersion": ""
     },
     {
+      "name": "donglemp10_esp32-s3_factory_2.0.0_115200.bin",
+      "dongleType": "Dongle-MP10",
+      "chipModel": "esp32-s3",
+      "firmwareType": "Official",
+      "firmwareDesc": "factory",
+      "version": "2.0.0",
+      "baudRate": "115200",
+      "sdkVersion": ""
+    },
+    {
       "name": "donglemzg23_esp32_factory_1.0.0_115200.bin",
       "dongleType": "Dongle-MZG23",
       "chipModel": "esp32",
